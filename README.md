@@ -4,14 +4,16 @@
 A machine learning project that classifies Iris flowers into three distinct species (Setosa, Versicolor, Virginica) based on four morphological features: sepal length, sepal width, petal length, and petal width. 
 
 ## 2. Project Directory Structure
-├── artifacts/
-│   └── iris_classifier.pkl         # Trained model
-├── notebooks/
-│   └── Decision Tree Classifier.ipynb # Data exploration and training script
-├── .gitignore                      # Files to exclude from Git tracking
-├── app.py                          # Deployment / user interface entry point
-├── README.md                       # Project report
-└── requirements.txt                # Python package dependencies
+    ```text
+    ├── artifacts/
+    │   └── iris_classifier.pkl            # Trained model
+    ├── notebooks/
+    │   └── Decision Tree Classifier.ipynb # Data exploration and training script
+    ├── .gitignore                         # Files to exclude from Git tracking
+    ├── app.py                             # Deployment / user interface entry point
+    ├── README.md                          # Project report
+    └── requirements.txt                   # Python package dependencies
+    ```
 
 ## 3. Dataset Characteristics
 * Source: UCI Machine Learning Repository (Loaded via Scikit-Learn)
@@ -41,4 +43,4 @@ Make sure you have Miniconda/Anaconda installed.
 
 3. Run the application:
    ```bash
-   python app.py
+   streamlit run app.py
