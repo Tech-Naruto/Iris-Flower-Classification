@@ -5,7 +5,6 @@ A machine learning project that classifies Iris flowers into three distinct spec
 
 ## 2. Project Directory Structure
 
-    ```text
     ├── artifacts/
     │   └── iris_classifier.pkl            # Trained model
     ├── notebooks/
@@ -14,7 +13,7 @@ A machine learning project that classifies Iris flowers into three distinct spec
     ├── app.py                             # Deployment / user interface entry point
     ├── README.md                          # Project report
     └── requirements.txt                   # Python package dependencies
-    ```
+
 
 ## 3. Dataset Characteristics
 * Source: UCI Machine Learning Repository (Loaded via Scikit-Learn)
